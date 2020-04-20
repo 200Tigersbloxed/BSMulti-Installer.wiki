@@ -10,3 +10,11 @@ This is just going to be a wiki explaining how to do cool stuff with the install
 
 ## FAQ
 [faq](https://github.com/200Tigersbloxed/BSMulti-Installer/wiki/FAQ)
+
+## Something is wrong that isn't addressed on here
+2 Options
+
+1. Submit an issue [here](https://github.com/200Tigersbloxed/BSMulti-Installer/issues)
+2. Ask for help in this [discord](https://discord.gg/beatsabermods)
+
+**DO NOT ASK FOR HELP IN** `#multiplayer` **ASK FOR HELP IN** `#pc-help`
