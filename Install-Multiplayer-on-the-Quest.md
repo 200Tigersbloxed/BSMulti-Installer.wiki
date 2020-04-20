@@ -46,3 +46,6 @@ That is your device, so click YES
 
 # FAQ
 Q: Do I have to use Oculus' Link cable? A: No, any cable that supports USBC to USB 3.0 will work, but please make sure that the 3.0 cable is high quality! (USB 3.0 at 5Gbps [Cheap USBC to USB3.0 cable that will work](https://www.amazon.com/gp/product/B01MZIPYPY/))
+
+Q: Can't I just use the Charging Cable that came with the Quest?
+A: **NO**, it's not fast enough to power, and transfer (a whole lot of data) from the computer to the PC.
