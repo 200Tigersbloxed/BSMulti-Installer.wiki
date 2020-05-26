@@ -24,7 +24,7 @@ RiftCat for Oculus Quest Wireless Streaming
 + VR Ready PC
 + Beat Saber owned on PC (Steam only for this method) (If you own Beat Saber on the Quest, you'll need to buy it again for the PC)
 + [Riftcat](https://riftcat.com/vridge)
-+ 5G Router to connect to (I use the one that came with my tpcast)
++ 5Ghz Router to connect to (I use the one that came with my tpcast)
 + SteamVR
 
 ## Step(s) 1
