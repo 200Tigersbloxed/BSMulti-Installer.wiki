@@ -4,7 +4,7 @@ Oculus Link Cable
 ## REQUIREMENTS
 + VR Ready PC
 + Beat Saber owned on PC (Whether that be the Oculus Store, or steam) (If you own Beat Saber on the Quest, you'll need to buy it again for the PC)
-+ USB-C to USB3.0 (Or an [Oculus Link Cable](https://www.amazon.com/Oculus-Virtual-Reality-Headset-Cable-Gaming/dp/B081SHD773))
++ USB-C to USB3.0 (Or 2.0, but Oculus recommends 3.0) (Or an [Oculus Link Cable](https://www.amazon.com/Oculus-Virtual-Reality-Headset-Cable-Gaming/dp/B081SHD773))
 
 ## Step 1
 + Install the [Oculus Desktop App](https://www.oculus.com/setup/) for your PC.
