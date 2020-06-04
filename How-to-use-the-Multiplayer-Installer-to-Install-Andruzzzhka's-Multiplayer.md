@@ -12,7 +12,6 @@ Right click the ZIP File then press Extract All... then press Extract, then open
 Note: If you don't see a .exe file, you downloaded the Source Code, and you need to refer back to Step 1.
 
 ## Step 3
-Run the exe file and select the mod
 Right click the exe file, and click Run as Administrator.
 Now you're probably saying "Why do I have to run it as administrator?"
 You don't really have to, but if you don't wanna risk getting this error
