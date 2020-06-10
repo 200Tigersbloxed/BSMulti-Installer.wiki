@@ -46,7 +46,7 @@ okay hard part done now easy part
 ## Step 2
 Installing Multiplayer
 
-Please select a Multiplayer to install, and extract the zip folder it downloads
+Please select a Multiplayer to install, and extract the zip folder it downloads. **DO NOT DOWNLOAD BOTH**
 + [Multiplayer with Avatars](https://tigersserver.xyz/andruzzzhkalatest)
 + [Multiplayer Without Avatars](https://tigersserver.xyz/zingabopplatest)
 
