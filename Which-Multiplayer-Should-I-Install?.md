@@ -9,6 +9,7 @@ Positives:
 
 Negatives:
 + Full Body Tracking may break the entire screen
++ Lag spikes from Custom Avatars
 
 ## Zingabopp's Multiplayer
 Zingabopp's Multiplayer is the exact same as Andruzzzhka's, but without avatars.
@@ -16,3 +17,4 @@ Zingabopp's Multiplayer is the exact same as Andruzzzhka's, but without avatars.
 
 Positives:
 Same as Andruzzzhka's
++ Less lag
