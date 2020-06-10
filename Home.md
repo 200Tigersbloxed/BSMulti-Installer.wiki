@@ -4,9 +4,8 @@ This is just going to be a wiki explaining how to do cool stuff with the install
 
 ## Read this Stuff first
 
-[README](https://github.com/200Tigersbloxed/BSMulti-Installer/blob/master/README.md)
-
-[faq](https://github.com/200Tigersbloxed/BSMulti-Installer/wiki/FAQ)
++ [README](https://github.com/200Tigersbloxed/BSMulti-Installer/blob/master/README.md)
++ [faq](https://github.com/200Tigersbloxed/BSMulti-Installer/wiki/FAQ)
 
 ## Installing Multiplayer Client
 
